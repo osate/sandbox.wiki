@@ -1,3 +1,4 @@
 Welcome to the sandbox $\Gamma\alpha\mu\mu\alpha$ wiki!
 $e^x$
 $$e^x$$
+$$\int_0^\infty e^{-x^2} dx$$
